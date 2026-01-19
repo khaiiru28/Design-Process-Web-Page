@@ -17,7 +17,7 @@ import {
   TrendingUp,
   Layers
 } from 'lucide-react';
-import workflowDiagram from 'figma:asset/eaa988fc26e400e48f2586c24442e2cd079719e6.png';
+import workflowDiagram from '../../assets/eaa988fc26e400e48f2586c24442e2cd079719e6.png';
 
 export function ResearchPage() {
   const tools = [
